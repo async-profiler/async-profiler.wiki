@@ -5,11 +5,10 @@ and to track memory allocations. The profiler works with
 OpenJDK, Oracle JDK and other Java runtimes based on the HotSpot JVM.
 
 
-# Table of content 
+# Table of contents
 
-[Why yet another profiler?](https://github.com/jvm-profiling-tools/async-profiler/wiki/Why-yet-another-profiler%3F)
-
-[Basic Usage](https://github.com/jvm-profiling-tools/async-profiler/wiki/Basic-Usage)
+* [Why yet another profiler?](https://github.com/jvm-profiling-tools/async-profiler/wiki/Why-yet-another-profiler%3F)
+* [Basic Usage](https://github.com/jvm-profiling-tools/async-profiler/wiki/Basic-Usage)<br/>
 
 Profiler modes:
 * [CPU profiling](https://github.com/jvm-profiling-tools/async-profiler/wiki/CPU-profiling)
@@ -19,13 +18,11 @@ Profiler modes:
 * [Wall clock profiling](https://github.com/jvm-profiling-tools/async-profiler/wiki/Wall-clock-profiling)
 * [Embedded profiling as Java Agent](https://github.com/jvm-profiling-tools/async-profiler/wiki/Embedded-profiling-as-Java-Agent)
 
-[Flame Graph visualization](https://github.com/jvm-profiling-tools/async-profiler/wiki/Flame-Graph-visualization)
-
-[Profiling Java in a container](https://github.com/jvm-profiling-tools/async-profiler/wiki/Profiling-Java-in-a-container)
-
-[Restrictions/Limitations](https://github.com/jvm-profiling-tools/async-profiler/wiki/Restrictions-and-Limitations)
-
-[Troubleshooting](https://github.com/jvm-profiling-tools/async-profiler/wiki/Troubleshooting)
+More info:
+* [Flame Graph visualization](https://github.com/jvm-profiling-tools/async-profiler/wiki/Flame-Graph-visualization)
+* [Profiling Java in a container](https://github.com/jvm-profiling-tools/async-profiler/wiki/Profiling-Java-in-a-container)
+* [Restrictions/Limitations](https://github.com/jvm-profiling-tools/async-profiler/wiki/Restrictions-and-Limitations)
+* [Troubleshooting](https://github.com/jvm-profiling-tools/async-profiler/wiki/Troubleshooting)
 
 # Profiler Options
 
