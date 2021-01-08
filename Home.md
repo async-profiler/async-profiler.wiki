@@ -1,12 +1,3 @@
-# async-profiler
-
-This project is a low overhead sampling profiler for Java
-that does not suffer from [Safepoint bias problem](http://psy-lob-saw.blogspot.ru/2016/02/why-most-sampling-java-profilers-are.html).
-It features HotSpot-specific APIs to collect stack traces
-and to track memory allocations. The profiler works with
-OpenJDK, Oracle JDK and other Java runtimes based on the HotSpot JVM.
-
-
 # Table of contents
 
 * [Why yet another profiler?](https://github.com/jvm-profiling-tools/async-profiler/wiki/Why-yet-another-profiler%3F)
