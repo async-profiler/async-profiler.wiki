@@ -81,12 +81,6 @@ occur in a container when running Ubuntu with Linux kernel 5.x.
 This is the OS bug, see https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1843018.
 
 ```
-[frame_buffer_overflow]
-```
-This message in the output means there was not enough space to store all call traces.
-Consider increasing frame buffer size with `-b` option.
-
-```
 Output file is not created
 ```
 Output file is written by the target JVM process, not by the profiler script.

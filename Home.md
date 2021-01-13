@@ -74,11 +74,6 @@ Example: `./profiler.sh -i 500us 8983`
 than default 2048.  
 Example: `./profiler.sh -j 30 8983`
 
-* `-b N` - sets the frame buffer size, in the number of Java
-method ids that should fit in the buffer. If you receive messages about an
-insufficient frame buffer size, increase this value from the default.  
-Example: `./profiler.sh -b 5000000 8983`
-
 * `-t` - profile threads separately. Each stack trace will end with a frame
 that denotes a single thread.  
 Example: `./profiler.sh -t 8983`
@@ -100,8 +95,8 @@ Example: `./profiler.sh -t 8983`
   [FlameGraph](https://github.com/brendangregg/FlameGraph) script. This is
   a collection of call stacks, where each line is a semicolon separated list
   of frames followed by a counter.
-  - `svg[=C]` - produce Flame Graph in SVG format.
-  - `tree[=C]` - produce call tree in HTML format.  
+  - `html[=C]` - produce Flame Graph in HTML format.
+  - `tree[=C]` - produce Call Tree in HTML format.  
      --reverse option will generate backtrace view. 
   
   `C` is a counter type:
@@ -118,8 +113,8 @@ while `-X` is the pattern that *must not* occur in any of stack traces in the ou
 a star `*` that denotes any (possibly empty) sequence of characters.  
 Example: `./profiler.sh -I 'Primes.*' -I 'java/*' -X '*Unsafe.park*' 8983`
 
-* `--title TITLE`, `--width PX`, `--height PX`, `--minwidth PX`, `--reverse` - FlameGraph parameters.  
-Example: `./profiler.sh -f profile.svg --title "Sample CPU profile" --minwidth 0.5 8983`
+* `--title TITLE`, `--minwidth PX`, `--reverse` - FlameGraph parameters.  
+Example: `./profiler.sh -f profile.html --title "Sample CPU profile" --minwidth 0.5 8983`
 
 * `-f FILENAME` - the file name to dump the profile information to.  
 `%p` in the file name is expanded to the PID of the target JVM;  
