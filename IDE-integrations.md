@@ -6,6 +6,6 @@ If you are using IntelliJ IDEA, no additional installation is required. The inte
 
 Supported versions: 2018.3+ Ultimate Edition
 
-For more information, refer to [IntelliJ IDEA documentation](https://www.jetbrains.com/help/idea/cpu-profiler.html)
+For more information, refer to [IntelliJ IDEA documentation](https://www.jetbrains.com/help/idea/cpu-profiler.html).
 
 
