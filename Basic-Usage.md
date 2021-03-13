@@ -1,10 +1,10 @@
-As of Linux 4.6, capturing kernel call stacks using `perf_events` from a non-
-root process requires setting two runtime variables. You can set them using
+As of Linux 4.6, capturing kernel call stacks using `perf_events` from a non-root
+process requires setting two runtime variables. You can set them using
 sysctl or as follows:
 
 ```
-# echo 1 > /proc/sys/kernel/perf_event_paranoid
-# echo 0 > /proc/sys/kernel/kptr_restrict
+# sysctl kernel.perf_event_paranoid=1
+# sysctl kernel.kptr_restrict=0
 ```
 
 To run the agent and pass commands to it, the helper script `profiler.sh`

@@ -12,17 +12,17 @@ This approach has the following advantages compared to using `perf_events`
 directly with a Java agent that translates addresses to Java method names:
 
 * Works on older Java versions because it doesn't require
-`-XX:+PreserveFramePointer`, which is only available in JDK 8u60 and later.
+  `-XX:+PreserveFramePointer`, which is only available in JDK 8u60 and later.
 
 * Does not introduce the performance overhead from `-XX:+PreserveFramePointer`,
-which can in rare cases be as high as 10%.
+  which can in rare cases be as high as 10%.
 
 * Does not require generating a map file to map Java code addresses to method
-names.
+  names.
 
 * Works with interpreter frames.
 
 * Does not require writing out a perf.data file for further processing in
-user space scripts.
+  user space scripts.
 
 If you wish to resolve frames within `libjvm`, the [debug symbols](#installing-debug-symbols) are required.

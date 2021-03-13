@@ -17,12 +17,8 @@ and suitable for production. On the other hand, the collected data
 may be incomplete, though in practice it will often reflect the top allocation
 sources.
 
-Sampling interval can be adjusted with `-i` option.
-For example, `-i 500k` will take one sample after 500 KB of allocated
+Sampling interval can be adjusted with `--alloc` option.
+For example, `--alloc 500k` will take one sample after 500 KB of allocated
 space on average. However, intervals less than TLAB size will not take effect.
-
-Unlike Java Mission Control which uses a similar approach, async-profiler
-does not require Java Flight Recorder or any other JDK commercial feature.
-It is completely based on open source technologies and it works with OpenJDK.
 
 The minimum supported JDK version is 7u40 where the TLAB callbacks appeared.
