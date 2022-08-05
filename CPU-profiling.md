@@ -25,4 +25,4 @@ directly with a Java agent that translates addresses to Java method names:
 * Does not require writing out a perf.data file for further processing in
   user space scripts.
 
-If you wish to resolve frames within `libjvm`, the [debug symbols](#installing-debug-symbols) are required.
+If you wish to resolve frames within `libjvm`, the [debug symbols](https://github.com/jvm-profiling-tools/async-profiler/wiki/Installing-Debug-Symbols) are required.
