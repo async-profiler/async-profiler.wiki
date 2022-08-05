@@ -18,4 +18,4 @@ or disable it altogether with `--security-opt seccomp=unconfined` option. In
 addition, `--cap-add SYS_ADMIN` may be required.
 
 Alternatively, if changing Docker configuration is not possible,
-you may fall back to `-e itimer` profiling mode, see [Troubleshooting](#troubleshooting).
+you may fall back to `-e itimer` profiling mode, see [Troubleshooting](https://github.com/jvm-profiling-tools/async-profiler/wiki/Troubleshooting).
